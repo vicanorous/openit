@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MERY CRISMAS!!1 (final)(FINAL2).html</title>
+<style>
+:root{--bg:#d65db1;--a:#63c66b;--b:#f2df63;--t:#22229a;--box:#e59a55;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#46521a;--a:#5e2457;--b:#6cc9cd;--t:#f08a80;--box:#6b6426;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;padding:12px 12px 120px;text-align:center;color:var(--t);overflow-x:hidden;
+ font-family:"Comic Sans MS","Chalkboard SE","Comic Neue",cursive;
+ background:repeating-conic-gradient(var(--bg) 0 25%,var(--a) 0 50%) 0 0/46px 46px}
+h1{font:44px/1 "Papyrus","Bradley Hand",cursive;color:var(--b);text-shadow:4px 4px var(--t),-3px -2px red;transform:rotate(-5deg);animation:w 1.6s infinite alternate}
+@keyframes w{to{transform:rotate(6deg) skew(12deg) scale(.9)}}
+.box{background:var(--box);border:9px ridge var(--b);margin:22px auto;max-width:420px;padding:12px;transform:rotate(2deg)}
+.box:nth-of-type(even){transform:rotate(-3deg);border-style:dashed;font-family:"Brush Script MT","Segoe Script",cursive;font-size:22px}
+marquee{font-size:24px;background:var(--b);font-weight:bold}
+button,input{font:18px "Comic Sans MS","Chalkboard SE",cursive;color:var(--t);background:var(--b);border:5px outset var(--a);padding:8px;margin:6px}
+#no{font-size:9px;padding:2px}
+#yes{font-size:28px;transition:transform .15s;position:relative;z-index:2}
+#bar{height:26px;border:3px solid var(--t);background:var(--bg)}#fill{height:100%;width:90%;background:var(--t)}
+.fall{position:fixed;top:-50px;font-size:32px;pointer-events:none;animation:f 6s linear forwards}
+@keyframes f{to{transform:translateY(110vh) rotate(720deg)}}
+#pop{display:none;position:fixed;inset:18% 5%;background:var(--b);border:12px groove red;padding:14px;z-index:9;overflow:auto;font-size:21px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<meta name="description" content="I got u a Christmas present. Open it with ur sound on.">
+<meta property="og:title" content="U have 1 Christmas present 🎁">
+<meta property="og:description" content="Open it with ur sound on.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>">
+</head>
+<body>
+<marquee>🎅 WELCOM TO MY WEBSIGHT!!! 🎄 BEST VIEWD ON NOKIA 3310 🎄 U ARE VISITOR #000000001 🎅</marquee>
+<h1>MERY<br>CRISMAS!!!1</h1>
+
+<div class="box">
+  <b>Santa has reviewed ur behaviour.</b><br>
+  He laughed. Then he closed the tab.
+</div>
+
+<div class="box">
+  Loading ur Christmas present…
+  <div id="bar"><div id="fill"></div></div>
+  <p id="status">90% almost there!!</p>
+</div>
+
+<div class="box">
+  <b>CLAIM UR FREE GIFT 🎁</b><br>
+  <button id="yes" data-goatcounter-click="claim-attempt">CLAIM</button><br>
+  <button id="no" data-goatcounter-click="hate-joy">no i hate joy</button>
+</div>
+
+<div class="box">
+  Sign up 4 our newsletter<br>
+  <input id="name" placeholder="ur name (backwards)">
+  <button id="sub" data-goatcounter-click="delete-subscribe">Delete</button>
+  <p id="msg"></p>
+</div>
+
+<div class="box" id="sharebox">
+  <b>Why suffer alone? 😈</b><br>
+  <button id="share" data-goatcounter-click="share">RUIN A FRIEND'S CHRISTMAS</button><br>
+  <button id="wa" data-goatcounter-click="whatsapp">send on WhatsApp</button><button id="copy" data-goatcounter-click="copy-link">copy link</button>
+  <p id="smsg"></p>
+</div>
+
+<button id="music" data-goatcounter-click="music">🔇 mute (plays music)</button>
+<p style="font-size:8px">© 1847 all rights lefted. By continuing to exist u accept cookies, mince pies and our terms.</p>
+
+<div id="pop" role="dialog">
+  <h2>🎉 CONGRATULASHUNS 🎉</h2>
+  <p>Ur gift is… <b>NOTHING.</b></p>
+  <p>U really tapped a button on a website that looks like THIS? On CHRISTMAS? Go and help wash the plates. 🍽️</p>
+  <button id="close" data-goatcounter-click="popup-close">close (opens again)</button>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+let dodges=0,dodged=false;
+function dodge(e){
+  dodged=false;
+  if(dodges<6){dodged=true;dodges++;
+    $('yes').style.transform=`translate(${Math.random()*160-80}px,${Math.random()*100-50}px) rotate(${Math.random()*60-30}deg)`;
+    $('yes').textContent=['CLAIM','too slow','lol','nope','pls try harder','ok last one','fine.'][dodges];}
+}
+$('yes').addEventListener('pointerdown',dodge);
+$('yes').onclick=e=>{const d=dodged;dodged=false;if(d&&e.detail!==0)return;$('pop').style.display='block';};
+let closes=0;
+$('close').onclick=()=>{$('pop').style.display='none';if(++closes<3)setTimeout(()=>$('pop').style.display='block',1200);};
+$('no').onclick=()=>alert('Wrong. Joy has been added to ur cart. Qty: 47');
+
+let p=90;
+setInterval(()=>{p-=3;if(p<0)p=90;$('fill').style.width=p+'%';
+  $('status').textContent=p+'% '+(p>60?'almost there!!':p>30?'wait, going back':'who unplugged santa');},700);
+
+$('name').oninput=e=>{const v=e.target.value;if(v)$('msg').textContent='Hello, '+[...v].reverse().join('')+'. Weird name.';};
+$('sub').onclick=()=>{$('name').value='';$('msg').textContent='Subscribed!! 900 emails per hour. No unsubscribe. 💌';};
+
+// Jingle Bells (1857), deliberately out of tune, loops until muted
+let ctx,muted=false,next=0,wasRunning=false;
+const E=330,G=392,C=262,D=294,F=349,tune=[E,E,E,E,E,E,E,G,C,D,E,F,F,F,F,F,E,E,E,E,D,D,E,D,G];
+let i=0;
+function schedule(){
+  if(!ctx||muted)return;
+  while(next<ctx.currentTime+1){
+    const o=ctx.createOscillator(),g=ctx.createGain(),len=0.15+Math.random()*0.25;
+    o.type='square';o.frequency.value=tune[i++%tune.length]*(0.93+Math.random()*0.14);
+    g.gain.value=0.06;o.connect(g).connect(ctx.destination);
+    o.start(next);o.stop(next+len);next+=len+0.04;
+  }
+}
+function play(){
+  if(muted)return;
+  if(!ctx){ctx=new (window.AudioContext||window.webkitAudioContext)();next=ctx.currentTime;}
+  ctx.resume();schedule();$('music').textContent='make it stop';
+}
+setInterval(schedule,250);
+addEventListener('load',play);
+addEventListener('pointerdown',()=>{wasRunning=!!ctx&&ctx.state==='running';},true);
+['pointerdown','pointerup','touchend','click','keydown'].forEach(ev=>addEventListener(ev,play,true));
+$('music').onclick=e=>{
+  if(!muted&&!wasRunning&&e.detail!==0)return;
+  muted=!muted;
+  if(muted){ctx.suspend();$('music').textContent='🔇 mute (plays music)';}else play();
+};
+setInterval(()=>{const s=document.createElement('div');s.className='fall';
+  s.textContent=['🧦','🥔','🎄','🍗','🧾','🎅'][Math.random()*6|0];
+  s.style.left=Math.random()*90+'vw';document.body.appendChild(s);setTimeout(()=>s.remove(),6000);},600);
+</script>
+
+<div id="cookie" style="position:fixed;left:0;right:0;bottom:0;background:var(--box);border-top:6px ridge var(--b);padding:8px;z-index:8;max-height:60vh;overflow:auto">
+ <span id="ctext">🍪 We use cookies. And ur biscuits.</span><br>
+ <button id="accept" data-goatcounter-click="cookie-accept">Accept</button><button id="reject" data-goatcounter-click="cookie-reject">Reject</button>
+</div>
+<div id="cap" style="display:none;position:fixed;inset:10% 4%;background:var(--box);border:10px double var(--t);z-index:10;padding:10px;overflow:auto">
+ <b>PROVE U ARE NOT THE GRINCH</b><p>Tap all squares containing joy</p>
+ <div id="grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:4px"></div>
+ <button id="verify" data-goatcounter-click="captcha-verify">Verify</button><p id="capmsg"></p>
+</div>
+<script>
+const nags=['🍪 Rejected? We didnt hear u.','🍪 This banner has feelings.','🍪 Look how big u made it.','🍪 ACCEPT. THE. COOKIE.'];
+let r=0;
+$('reject').onclick=()=>{$('ctext').textContent=nags[r%4];r++;$('cookie').style.padding=Math.min(8+r*30,130)+'px 8px';$('accept').style.fontSize=Math.min(18+r*8,50)+'px';$('reject').style.fontSize=Math.max(18-r*3,9)+'px';};
+let tries=0;
+$('accept').onclick=()=>{$('cookie').style.display='none';$('cap').style.display='block';};
+for(let i=0;i<9;i++){const b=document.createElement('button');b.textContent=['🧾','🥔','🧦'][i%3];b.style.margin=0;b.dataset.goatcounterClick='captcha-square';b.onclick=()=>b.style.borderStyle=b.style.borderStyle==='inset'?'outset':'inset';$('grid').appendChild(b);}
+$('verify').onclick=()=>{tries++;
+ if(tries<3){$('capmsg').textContent=['Wrong. There is no joy here.','Still wrong. The potato is offended.'][tries-1];[...$('grid').children].forEach(b=>{b.style.borderStyle='outset';$('grid').appendChild($('grid').children[Math.random()*9|0]);});}
+ else{$('cap').style.display='none';alert('Verified: u are 100% the Grinch.');}};
+// page slowly tilts while you scroll
+addEventListener('scroll',()=>{document.querySelector('h1').style.letterSpacing=(scrollY%14)+'px';document.body.style.rotate=(Math.sin(scrollY/120)*2)+'deg';});
+// text field randomly eats letters
+$('name').addEventListener('input',e=>{if(e.target.value.length>3&&Math.random()<.3)e.target.value=e.target.value.slice(0,-2);});
+</script>
+<script>
+const text="I got u a Christmas present 🎁 Open it with ur sound on.";
+const hosted=location.protocol.startsWith('http');
+const say=m=>$('smsg').textContent=m;
+const notLive=()=>say('Put this site online first, then friends can suffer.');
+async function copy(){
+  if(!hosted)return notLive();
+  try{await navigator.clipboard.writeText(text+' '+location.href);say('Copied. Go and cause problems.');}
+  catch{prompt('Copy this link:',location.href);}
+}
+$('copy').onclick=copy;
+$('wa').onclick=()=>{if(!hosted)return notLive();window.open('https://wa.me/?text='+encodeURIComponent(text+' '+location.href),'_blank','noopener');};
+$('share').onclick=async()=>{
+  if(!hosted)return notLive();
+  if(!navigator.share)return copy();
+  try{await navigator.share({title:'A present for u 🎄',text,url:location.href});say('Another Christmas ruined. Proud of u.');}
+  catch(e){if(e.name!=='AbortError')copy();else say('Coward.');}
+};
+</script>
+<!-- Tracking: replace YOURCODE with your GoatCounter code -->
+<script data-goatcounter="https://YOURCODE.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
